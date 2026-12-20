@@ -7,7 +7,6 @@
 
     <meta name="author" content="Jiong Lin">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
     <link rel="stylesheet" type="text/css" href="stylesheet.css">
     
   </head>
@@ -23,12 +22,12 @@
                   Jiong Lin
                 </p>
                 <p >
-                  I am a PhD student at the <a href="https://www.creativemachineslab.com/">Creative Machines lab</a>, starting in the Fall 2023 semester under the supervision of Prof. <a href="https://hodlipson.com">Hod Lipson</a>. My research focuses on robotics and machine learning.
-                  Previously, I was a research-track master's student, working on both hardware and deep learning projects. I earned my bachelor's degree in Mechanical Engineering from <a href="https://www.hust.edu.cn/">Huazhong University of Science and Technology</a>.
+                  I am a researcher in robotics and machine learning. I received my PhD from Columbia University in 2026, advised by Prof. <a href="https://hodlipson.com">Hod Lipson</a> at the <a href="https://www.creativemachineslab.com/">Creative Machines Lab</a>, with a thesis on discovering physical structure in embodied systems. I am currently a research intern at <a href="https://www.tri.global/">Toyota Research Institute</a>. My work covers robot self-modeling, generative models of articulated and soft bodies, and simulation for robot design.
+                  Previously, I earned my master's degree at Columbia and my bachelor's degree in Mechanical Engineering from <a href="https://www.hust.edu.cn/">Huazhong University of Science and Technology</a>.
                 </p>
                 <p style="text-align:center">
                   <a href="mailto:jl6017@columbia.edu">Email</a> &nbsp;/&nbsp;
-                  <a href="data/Resume_Sep27.pdf">CV</a> &nbsp;/&nbsp;
+                  <a href="data/Resume_Dec19.pdf">CV</a> &nbsp;/&nbsp;
                   <a href="https://scholar.google.com/citations?user=BkYAzjwAAAAJ&hl=en">Scholar</a> &nbsp;/&nbsp;
                   <a href="https://x.com/jl84991885">Twitter</a> &nbsp;/&nbsp;
                   <a href="https://www.linkedin.com/in/jiong-lin-75a037218/">Linkedin</a> &nbsp;/&nbsp;
@@ -49,6 +48,132 @@
           </tbody></table>
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
+
+            <tr onmouseout="jamtet_stop()" onmouseover="jamtet_start()" style="display: flex; align-items: center;">
+              <td style="padding:10px; width:40%; vertical-align:middle; display: flex; justify-content: center;">
+                <div class="one">
+                  <div class="two" id='jamtet_image'>
+                    <video width="100%" muted autoplay loop playsinline>
+                      <source src="images/jamtet_video.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                  <img src="images/jamtet.jpg" width="100%">
+                </div>
+                <script type="text/javascript">
+                  function jamtet_start() {
+                    document.getElementById('jamtet_image').style.opacity = "1";
+                  }
+
+                  function jamtet_stop() {
+                    document.getElementById('jamtet_image').style.opacity = "0";
+                  }
+                  jamtet_stop();
+                </script>
+              </td>
+              <td style="padding:10px; width:60%; vertical-align:middle;">
+                <span class="papertitle">Physics-Based Sphere Packing for Lagrangian Mesh Morphing</span>
+                <br>
+                <strong>Jiong Lin</strong>,
+                <a href="https://hodlipson.com">Hod Lipson</a>
+                <br>
+                <strong><em>ICLR 2027</em></strong>
+                <br>
+                
+                <p></p>
+                <p>
+                  JamTet: a tetrahedral mesh representation built from jamming-based sphere packing and constrained Delaunay triangulation, used for Lagrangian mesh morphing and robot shape optimization.
+                </p>
+              </td>
+            </tr>
+
+            <tr onmouseout="articflow_stop()" onmouseover="articflow_start()" style="display: flex; align-items: center;">
+              <td style="padding:10px; width:40%; vertical-align:middle; display: flex; justify-content: center;">
+                <div class="one">
+                  <div class="two" id='articflow_image'>
+                    <video width="100%" muted autoplay loop playsinline>
+                      <source src="images/articflow_video.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                  <img src="images/articflow.jpg" width="100%">
+                </div>
+                <script type="text/javascript">
+                  function articflow_start() {
+                    document.getElementById('articflow_image').style.opacity = "1";
+                  }
+
+                  function articflow_stop() {
+                    document.getElementById('articflow_image').style.opacity = "0";
+                  }
+                  articflow_stop();
+                </script>
+              </td>
+              <td style="padding:10px; width:60%; vertical-align:middle;">
+                <a href="https://jl6017.github.io/ArticFlow/">
+                  <span class="papertitle">ArticFlow: Action-Conditioned Flow Matching for Skeleton-Free Articulated Generation</span>
+                </a>
+                <br>
+                <strong>Jiong Lin</strong>,
+                Jinchen Ruan,
+                <a href="https://hodlipson.com">Hod Lipson</a>
+                <br>
+                <strong><em>CoRL 2026</em></strong>
+                <br>
+                <a href="https://jl6017.github.io/ArticFlow/">project page</a>
+                /
+                <a href="https://arxiv.org/abs/2511.17883">arXiv</a>
+                /
+                <a href="https://github.com/jl6017/ArticFlow">code</a>
+                <p></p>
+                <p>
+                  A two-stage flow matching model that generates articulated robots and objects as point clouds from noise, and moves them under action control without a predefined skeleton.
+                </p>
+              </td>
+            </tr>
+
+            <tr onmouseout="tdcr_stop()" onmouseover="tdcr_start()" style="display: flex; align-items: center;">
+              <td style="padding:10px; width:40%; vertical-align:middle; display: flex; justify-content: center;">
+                <div class="one">
+                  <div class="two" id='tdcr_image'>
+                    <video width="100%" muted autoplay loop playsinline>
+                      <source src="images/tdcr_video.mp4" type="video/mp4">
+                      Your browser does not support the video tag.
+                    </video>
+                  </div>
+                  <img src="images/tdcr.jpg" width="100%">
+                </div>
+                <script type="text/javascript">
+                  function tdcr_start() {
+                    document.getElementById('tdcr_image').style.opacity = "1";
+                  }
+
+                  function tdcr_stop() {
+                    document.getElementById('tdcr_image').style.opacity = "0";
+                  }
+                  tdcr_stop();
+                </script>
+              </td>
+              <td style="padding:10px; width:60%; vertical-align:middle;">
+                <a href="https://www.roboticsproceedings.org/rss22/p198.html">
+                  <span class="papertitle">Continuum Robot Modeling with Action Conditioned Flow Matching</span>
+                </a>
+                <br>
+                <strong>Jiong Lin</strong>*,
+                Jinchen Ruan*,
+                <a href="https://hodlipson.com">Hod Lipson</a> &nbsp;(* equal contribution)
+                <br>
+                <strong><em>RSS 2026</em></strong>
+                <br>
+                <a href="https://www.roboticsproceedings.org/rss22/p198.html">paper</a>
+                /
+                <a href="https://arxiv.org/abs/2605.09216">arXiv</a>
+                <p></p>
+                <p>
+                  A point cloud flow matching model that learns the kinematics of a tendon-driven continuum robot and predicts its shape from motor configurations.
+                </p>
+              </td>
+            </tr>
 
             <tr onmouseout="genmech_stop()" onmouseover="genmech_start()" style="display: flex; align-items: center;">
               <td style="padding:10px; width:40%; vertical-align:middle; display: flex; justify-content: center;">
@@ -74,7 +199,7 @@
               </td>
               <td style="padding:10px; width:60%; vertical-align:middle;">
                 <a href="https://jl6017.github.io/GenMech/">
-                  <span class="papertitle">Generative Synthesis of Kinematic Mechanisms</span>
+                  <span class="papertitle">Creative Synthesis of Kinematic Mechanisms</span>
                 </a>
                 <br>
                 <strong>Jiong Lin</strong>, 
@@ -219,6 +344,30 @@
                 </script>
               </td>
               <td style="padding:10px; width:60%; vertical-align:middle;">
+                <a href="https://www.science.org/doi/10.1126/scirobotics.adx3017">
+                  <span class="papertitle">Learning realistic lip motions for humanoid face robots</span>
+                </a>
+                <br>
+                <a href="https://yuhang-hu.com/">Yuhang Hu</a>,
+                <strong>Jiong Lin</strong>,
+                <a href="https://judahgoldfeder.com/">Judah Allen Goldfeder</a>,
+                <a href="https://www.philippewyder.com/">Philippe M. Wyder</a>,
+                Yifeng Cao,
+                Steven Tian,
+                <a href="https://yunzhe.wang/">Yunzhe Wang</a>,
+                Jingran Wang,
+                Mengmeng Wang,
+                Jie Zeng,
+                <a href="https://cameron-mehlman.com/">Cameron Mehlman</a>,
+                <a href="https://www.wykac.com/">Yingke Wang</a>,
+                <a href="https://delinzeng.github.io/">Delin Zeng</a>,
+                <a href="http://boyuanchen.com/">Boyuan Chen</a>,
+                <a href="https://hodlipson.com">Hod Lipson</a>
+                <br>
+                <strong><em>Science Robotics 2026</em></strong>
+                <br>
+                <a href="https://www.science.org/doi/10.1126/scirobotics.adx3017">paper</a>
+                <p></p>
                 <a href="https://www.science.org/doi/10.1126/scirobotics.adi4724">
                   <span class="papertitle">Human-robot facial coexpression</span>
                 </a>
